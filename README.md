@@ -1,9 +1,8 @@
+# Kalkulator sederhana
 
-#Kalkulator sederhana
+Proyek latihan Git untuk mengembangkan kalkulator melalui branch dan pull request.
 
-#Proyek Latihan Praktim Git dengan 2 branch
-
-#cara menjalankan
+## Cara menjalankan
 
 ```
 python3 kalkulator.py

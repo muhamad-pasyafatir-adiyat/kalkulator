@@ -1,3 +1,11 @@
+# Catatan perubahan kalkulator
+
+- `3bf2fc2` menambahkan fungsi penjumlahan.
+- `66c037a` memisahkan fungsi bantu untuk menampilkan hasil operasi. Pada `d16656d`, file bantu berganti nama menjadi `utilitas.py`.
+- `1790037` mengeluarkan `debug.log` dari pelacakan Git. Pola di `.gitignore` juga mencakup folder `venv/` dan file `*.tmp` sejak `b608e81`.
+
+## Catatan latihan Praktikum 2
+
 Latihan Mandiri 1:
 Saat menggunakan git add -p dan memilih 'y' pada komentar pertama serta 'n' pada komentar kedua:
 - Keluaran git diff hanya menampilkan komentar kedua karena masih berada di working directory (belum di-stage).
